@@ -1,0 +1,13 @@
+package com.demo.Order_Management_crud;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class OrderManagementCrudApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(OrderManagementCrudApplication.class, args);
+	}
+
+}
