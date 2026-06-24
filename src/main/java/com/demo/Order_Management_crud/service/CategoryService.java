@@ -7,6 +7,8 @@ import java.util.List;
 
 public interface CategoryService {
 
-    CategoryDto createProductCtg(CategoryDto ctgDto);
+    //CategoryDto createProductCtg(CategoryDto ctgDto);
+
+    CategoryDto createCategory(CategoryDto dto);
     Page<CategoryDto> getAllCategoriesWithProducts(int page, int size);
 }

@@ -94,6 +94,10 @@ public class CategoryMapper {
             );
         }
 
+        System.out.println("--------------------------------");
+        System.out.println("Category : " + category.getCtgName());
+        System.out.println("Products in entity : " + category.getProducts().size());
+
         /*
          * Products
          */

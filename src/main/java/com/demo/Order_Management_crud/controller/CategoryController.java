@@ -18,9 +18,9 @@ public class CategoryController {
     }
 
     @PostMapping("/addCategories")
-    public ResponseEntity<CategoryDto> addProductswithCtgs(@RequestBody CategoryDto categoryDto){
-       CategoryDto savedCtg= categoryService.createProductCtg(categoryDto);
-       return ResponseEntity.status(HttpStatus.CREATED).body(savedCtg);
+    public ResponseEntity<String> addProductswithCtgs(@RequestBody CategoryDto categoryDto){
+       categoryService.createCategory(categoryDto);
+       return ResponseEntity.status(HttpStatus.CREATED).body("Categories and products added successfully");
 
     }
 
